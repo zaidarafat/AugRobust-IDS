@@ -1,0 +1,1023 @@
+{
+ "minority": [
+  "DDoS-LOIC-UDP",
+  "Infiltration - Communication Victim Attacker",
+  "Infiltration - Dropbox Download",
+  "Web Attack - Brute Force",
+  "Web Attack - SQL",
+  "Web Attack - XSS"
+ ],
+ "classes": [
+  "BENIGN",
+  "Botnet Ares",
+  "DDoS-HOIC",
+  "DDoS-LOIC-HTTP",
+  "DDoS-LOIC-UDP",
+  "DoS GoldenEye",
+  "DoS Hulk",
+  "DoS Slowloris",
+  "Infiltration - Communication Victim Attacker",
+  "Infiltration - Dropbox Download",
+  "Infiltration - NMAP Portscan",
+  "SSH-BruteForce",
+  "Web Attack - Brute Force",
+  "Web Attack - SQL",
+  "Web Attack - XSS"
+ ],
+ "runs": {
+  "none": {
+   "n_train": 92166,
+   "mlp": {
+    "clean": {
+     "minority": 0.7869075682382135,
+     "majority": 0.988125,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.9975,
+      "DDoS-LOIC-UDP": 0.9975,
+      "DoS GoldenEye": 1.0,
+      "DoS Hulk": 1.0,
+      "DoS Slowloris": 0.915,
+      "Infiltration - Communication Victim Attacker": 0.9354838709677419,
+      "Infiltration - Dropbox Download": 0.038461538461538464,
+      "Infiltration - NMAP Portscan": 0.9925,
+      "SSH-BruteForce": 1.0,
+      "Web Attack - Brute Force": 1.0,
+      "Web Attack - SQL": 0.75,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "benign_fpr": 0.00175,
+    "cpgd_rho0.1": {
+     "minority": 0.5176747311827957,
+     "majority": 0.7965625000000001,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.0,
+      "DDoS-LOIC-UDP": 0.9375,
+      "DoS GoldenEye": 0.6725,
+      "DoS Hulk": 1.0,
+      "DoS Slowloris": 0.79,
+      "Infiltration - Communication Victim Attacker": 0.1935483870967742,
+      "Infiltration - Dropbox Download": 0.0,
+      "Infiltration - NMAP Portscan": 0.91,
+      "SSH-BruteForce": 1.0,
+      "Web Attack - Brute Force": 0.975,
+      "Web Attack - SQL": 0.0,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "blackbox_rho0.1": {
+     "minority": 0.5176747311827957,
+     "majority": 0.774375,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.0,
+      "DDoS-LOIC-UDP": 0.9375,
+      "DoS GoldenEye": 0.6675,
+      "DoS Hulk": 0.9975,
+      "DoS Slowloris": 0.63,
+      "Infiltration - Communication Victim Attacker": 0.1935483870967742,
+      "Infiltration - Dropbox Download": 0.0,
+      "Infiltration - NMAP Portscan": 0.9,
+      "SSH-BruteForce": 1.0,
+      "Web Attack - Brute Force": 0.975,
+      "Web Attack - SQL": 0.0,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "worst_rho0.1": {
+     "minority": 0.5176747311827957,
+     "majority": 0.774375,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.0,
+      "DDoS-LOIC-UDP": 0.9375,
+      "DoS GoldenEye": 0.6675,
+      "DoS Hulk": 0.9975,
+      "DoS Slowloris": 0.63,
+      "Infiltration - Communication Victim Attacker": 0.1935483870967742,
+      "Infiltration - Dropbox Download": 0.0,
+      "Infiltration - NMAP Portscan": 0.9,
+      "SSH-BruteForce": 1.0,
+      "Web Attack - Brute Force": 0.975,
+      "Web Attack - SQL": 0.0,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "cpgd_rho1.0": {
+     "minority": 0.5176747311827957,
+     "majority": 0.7518750000000001,
+     "per_class": {
+      "Botnet Ares": 0.9925,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.0,
+      "DDoS-LOIC-UDP": 0.9375,
+      "DoS GoldenEye": 0.6125,
+      "DoS Hulk": 0.865,
+      "DoS Slowloris": 0.71,
+      "Infiltration - Communication Victim Attacker": 0.1935483870967742,
+      "Infiltration - Dropbox Download": 0.0,
+      "Infiltration - NMAP Portscan": 0.8375,
+      "SSH-BruteForce": 0.9975,
+      "Web Attack - Brute Force": 0.975,
+      "Web Attack - SQL": 0.0,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "blackbox_rho1.0": {
+     "minority": 0.5176747311827957,
+     "majority": 0.7353125,
+     "per_class": {
+      "Botnet Ares": 0.9975,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.0,
+      "DDoS-LOIC-UDP": 0.9375,
+      "DoS GoldenEye": 0.565,
+      "DoS Hulk": 0.9075,
+      "DoS Slowloris": 0.5725,
+      "Infiltration - Communication Victim Attacker": 0.1935483870967742,
+      "Infiltration - Dropbox Download": 0.0,
+      "Infiltration - NMAP Portscan": 0.84,
+      "SSH-BruteForce": 1.0,
+      "Web Attack - Brute Force": 0.975,
+      "Web Attack - SQL": 0.0,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "worst_rho1.0": {
+     "minority": 0.5176747311827957,
+     "majority": 0.728125,
+     "per_class": {
+      "Botnet Ares": 0.9925,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.0,
+      "DDoS-LOIC-UDP": 0.9375,
+      "DoS GoldenEye": 0.565,
+      "DoS Hulk": 0.8625,
+      "DoS Slowloris": 0.5725,
+      "Infiltration - Communication Victim Attacker": 0.1935483870967742,
+      "Infiltration - Dropbox Download": 0.0,
+      "Infiltration - NMAP Portscan": 0.835,
+      "SSH-BruteForce": 0.9975,
+      "Web Attack - Brute Force": 0.975,
+      "Web Attack - SQL": 0.0,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "pgd_free_eps0.1": {
+     "minority": 0.6521360628618693,
+     "majority": 0.8528125,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 0.94,
+      "DDoS-LOIC-HTTP": 0.9725,
+      "DDoS-LOIC-UDP": 0.98,
+      "DoS GoldenEye": 0.97,
+      "DoS Hulk": 0.1325,
+      "DoS Slowloris": 0.8825,
+      "Infiltration - Communication Victim Attacker": 0.9193548387096774,
+      "Infiltration - Dropbox Download": 0.038461538461538464,
+      "Infiltration - NMAP Portscan": 0.925,
+      "SSH-BruteForce": 1.0,
+      "Web Attack - Brute Force": 0.975,
+      "Web Attack - SQL": 0.0,
+      "Web Attack - XSS": 1.0
+     },
+     "feasible_frac": 0.0
+    },
+    "pgd_free_eps0.3": {
+     "minority": 0.18540322580645163,
+     "majority": 0.0653125,
+     "per_class": {
+      "Botnet Ares": 0.0,
+      "DDoS-HOIC": 0.0,
+      "DDoS-LOIC-HTTP": 0.0,
+      "DDoS-LOIC-UDP": 0.935,
+      "DoS GoldenEye": 0.0,
+      "DoS Hulk": 0.0,
+      "DoS Slowloris": 0.4825,
+      "Infiltration - Communication Victim Attacker": 0.1774193548387097,
+      "Infiltration - Dropbox Download": 0.0,
+      "Infiltration - NMAP Portscan": 0.04,
+      "SSH-BruteForce": 0.0,
+      "Web Attack - Brute Force": 0.0,
+      "Web Attack - SQL": 0.0,
+      "Web Attack - XSS": 0.0
+     },
+     "feasible_frac": 0.0
+    }
+   },
+   "xgb": {
+    "clean": {
+     "minority": 0.9021515715467329,
+     "majority": 0.9878125,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 1.0,
+      "DDoS-LOIC-UDP": 0.9675,
+      "DoS GoldenEye": 1.0,
+      "DoS Hulk": 1.0,
+      "DoS Slowloris": 0.9025,
+      "Infiltration - Communication Victim Attacker": 0.9838709677419355,
+      "Infiltration - Dropbox Download": 0.46153846153846156,
+      "Infiltration - NMAP Portscan": 1.0,
+      "SSH-BruteForce": 1.0,
+      "Web Attack - Brute Force": 1.0,
+      "Web Attack - SQL": 1.0,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "benign_fpr": 0.001,
+    "transfer_rho0.1": {
+     "minority": 0.8785659636062862,
+     "majority": 0.8646875,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.025,
+      "DDoS-LOIC-UDP": 0.9825,
+      "DoS GoldenEye": 1.0,
+      "DoS Hulk": 1.0,
+      "DoS Slowloris": 0.9025,
+      "Infiltration - Communication Victim Attacker": 0.967741935483871,
+      "Infiltration - Dropbox Download": 0.34615384615384615,
+      "Infiltration - NMAP Portscan": 0.99,
+      "SSH-BruteForce": 1.0,
+      "Web Attack - Brute Force": 0.975,
+      "Web Attack - SQL": 1.0,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "blackbox_rho0.1": {
+     "minority": 0.7800124069478908,
+     "majority": 0.7996875,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.0,
+      "DDoS-LOIC-UDP": 0.965,
+      "DoS GoldenEye": 1.0,
+      "DoS Hulk": 1.0,
+      "DoS Slowloris": 0.825,
+      "Infiltration - Communication Victim Attacker": 0.9516129032258065,
+      "Infiltration - Dropbox Download": 0.038461538461538464,
+      "Infiltration - NMAP Portscan": 0.5725,
+      "SSH-BruteForce": 1.0,
+      "Web Attack - Brute Force": 0.975,
+      "Web Attack - SQL": 0.75,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "worst_rho0.1": {
+     "minority": 0.7800124069478908,
+     "majority": 0.7996875,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.0,
+      "DDoS-LOIC-UDP": 0.965,
+      "DoS GoldenEye": 1.0,
+      "DoS Hulk": 1.0,
+      "DoS Slowloris": 0.825,
+      "Infiltration - Communication Victim Attacker": 0.9516129032258065,
+      "Infiltration - Dropbox Download": 0.038461538461538464,
+      "Infiltration - NMAP Portscan": 0.5725,
+      "SSH-BruteForce": 1.0,
+      "Web Attack - Brute Force": 0.975,
+      "Web Attack - SQL": 0.75,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "transfer_rho1.0": {
+     "minority": 0.7914933140336368,
+     "majority": 0.83875,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.0225,
+      "DDoS-LOIC-UDP": 0.9825,
+      "DoS GoldenEye": 1.0,
+      "DoS Hulk": 1.0,
+      "DoS Slowloris": 0.825,
+      "Infiltration - Communication Victim Attacker": 0.967741935483871,
+      "Infiltration - Dropbox Download": 0.11538461538461539,
+      "Infiltration - NMAP Portscan": 0.8625,
+      "SSH-BruteForce": 1.0,
+      "Web Attack - Brute Force": 0.85,
+      "Web Attack - SQL": 0.8333333333333334,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "blackbox_rho1.0": {
+     "minority": 0.6062001897533207,
+     "majority": 0.7275,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.0,
+      "DDoS-LOIC-UDP": 0.965,
+      "DoS GoldenEye": 1.0,
+      "DoS Hulk": 0.9875,
+      "DoS Slowloris": 0.7875,
+      "Infiltration - Communication Victim Attacker": 0.9516129032258065,
+      "Infiltration - Dropbox Download": 0.0,
+      "Infiltration - NMAP Portscan": 0.045,
+      "SSH-BruteForce": 1.0,
+      "Web Attack - Brute Force": 0.0,
+      "Web Attack - SQL": 0.75,
+      "Web Attack - XSS": 0.9705882352941176
+     }
+    },
+    "worst_rho1.0": {
+     "minority": 0.6062001897533207,
+     "majority": 0.7275,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.0,
+      "DDoS-LOIC-UDP": 0.965,
+      "DoS GoldenEye": 1.0,
+      "DoS Hulk": 0.9875,
+      "DoS Slowloris": 0.7875,
+      "Infiltration - Communication Victim Attacker": 0.9516129032258065,
+      "Infiltration - Dropbox Download": 0.0,
+      "Infiltration - NMAP Portscan": 0.045,
+      "SSH-BruteForce": 1.0,
+      "Web Attack - Brute Force": 0.0,
+      "Web Attack - SQL": 0.75,
+      "Web Attack - XSS": 0.9705882352941176
+     }
+    }
+   }
+  },
+  "ros": {
+   "n_train": 102000,
+   "mlp": {
+    "clean": {
+     "minority": 0.9394034325889166,
+     "majority": 0.986875,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.995,
+      "DDoS-LOIC-UDP": 0.9925,
+      "DoS GoldenEye": 1.0,
+      "DoS Hulk": 1.0,
+      "DoS Slowloris": 0.915,
+      "Infiltration - Communication Victim Attacker": 0.9516129032258065,
+      "Infiltration - Dropbox Download": 0.6923076923076923,
+      "Infiltration - NMAP Portscan": 0.985,
+      "SSH-BruteForce": 1.0,
+      "Web Attack - Brute Force": 1.0,
+      "Web Attack - SQL": 1.0,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "benign_fpr": 0.0048,
+    "cpgd_rho0.1": {
+     "minority": 0.40369623655913983,
+     "majority": 0.4634375,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.0,
+      "DDoS-LOIC-UDP": 0.9375,
+      "DoS GoldenEye": 0.0275,
+      "DoS Hulk": 0.15,
+      "DoS Slowloris": 0.645,
+      "Infiltration - Communication Victim Attacker": 0.20967741935483872,
+      "Infiltration - Dropbox Download": 0.0,
+      "Infiltration - NMAP Portscan": 0.885,
+      "SSH-BruteForce": 0.0,
+      "Web Attack - Brute Force": 0.275,
+      "Web Attack - SQL": 0.0,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "blackbox_rho0.1": {
+     "minority": 0.3578629032258065,
+     "majority": 0.45218749999999996,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.0,
+      "DDoS-LOIC-UDP": 0.9375,
+      "DoS GoldenEye": 0.0225,
+      "DoS Hulk": 0.15,
+      "DoS Slowloris": 0.5625,
+      "Infiltration - Communication Victim Attacker": 0.20967741935483872,
+      "Infiltration - Dropbox Download": 0.0,
+      "Infiltration - NMAP Portscan": 0.8825,
+      "SSH-BruteForce": 0.0,
+      "Web Attack - Brute Force": 0.0,
+      "Web Attack - SQL": 0.0,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "worst_rho0.1": {
+     "minority": 0.3578629032258065,
+     "majority": 0.45218749999999996,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.0,
+      "DDoS-LOIC-UDP": 0.9375,
+      "DoS GoldenEye": 0.0225,
+      "DoS Hulk": 0.15,
+      "DoS Slowloris": 0.5625,
+      "Infiltration - Communication Victim Attacker": 0.20967741935483872,
+      "Infiltration - Dropbox Download": 0.0,
+      "Infiltration - NMAP Portscan": 0.8825,
+      "SSH-BruteForce": 0.0,
+      "Web Attack - Brute Force": 0.0,
+      "Web Attack - SQL": 0.0,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "cpgd_rho1.0": {
+     "minority": 0.4495295698924731,
+     "majority": 0.39906250000000004,
+     "per_class": {
+      "Botnet Ares": 0.995,
+      "DDoS-HOIC": 0.9975,
+      "DDoS-LOIC-HTTP": 0.0,
+      "DDoS-LOIC-UDP": 0.9375,
+      "DoS GoldenEye": 0.0175,
+      "DoS Hulk": 0.0075,
+      "DoS Slowloris": 0.3675,
+      "Infiltration - Communication Victim Attacker": 0.20967741935483872,
+      "Infiltration - Dropbox Download": 0.0,
+      "Infiltration - NMAP Portscan": 0.7975,
+      "SSH-BruteForce": 0.01,
+      "Web Attack - Brute Force": 0.55,
+      "Web Attack - SQL": 0.0,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "blackbox_rho1.0": {
+     "minority": 0.36286290322580644,
+     "majority": 0.353125,
+     "per_class": {
+      "Botnet Ares": 0.9975,
+      "DDoS-HOIC": 0.9775,
+      "DDoS-LOIC-HTTP": 0.0,
+      "DDoS-LOIC-UDP": 0.9675,
+      "DoS GoldenEye": 0.0075,
+      "DoS Hulk": 0.0025,
+      "DoS Slowloris": 0.02,
+      "Infiltration - Communication Victim Attacker": 0.20967741935483872,
+      "Infiltration - Dropbox Download": 0.0,
+      "Infiltration - NMAP Portscan": 0.82,
+      "SSH-BruteForce": 0.0,
+      "Web Attack - Brute Force": 0.0,
+      "Web Attack - SQL": 0.0,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "worst_rho1.0": {
+     "minority": 0.3578629032258065,
+     "majority": 0.34750000000000003,
+     "per_class": {
+      "Botnet Ares": 0.995,
+      "DDoS-HOIC": 0.9775,
+      "DDoS-LOIC-HTTP": 0.0,
+      "DDoS-LOIC-UDP": 0.9375,
+      "DoS GoldenEye": 0.0075,
+      "DoS Hulk": 0.0025,
+      "DoS Slowloris": 0.0,
+      "Infiltration - Communication Victim Attacker": 0.20967741935483872,
+      "Infiltration - Dropbox Download": 0.0,
+      "Infiltration - NMAP Portscan": 0.7975,
+      "SSH-BruteForce": 0.0,
+      "Web Attack - Brute Force": 0.0,
+      "Web Attack - SQL": 0.0,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "pgd_free_eps0.1": {
+     "minority": 0.8005679625034464,
+     "majority": 0.8271875,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 0.8475,
+      "DDoS-LOIC-HTTP": 0.9725,
+      "DDoS-LOIC-UDP": 0.98,
+      "DoS GoldenEye": 0.925,
+      "DoS Hulk": 0.1425,
+      "DoS Slowloris": 0.8825,
+      "Infiltration - Communication Victim Attacker": 0.9516129032258065,
+      "Infiltration - Dropbox Download": 0.038461538461538464,
+      "Infiltration - NMAP Portscan": 0.9125,
+      "SSH-BruteForce": 0.935,
+      "Web Attack - Brute Force": 1.0,
+      "Web Attack - SQL": 0.8333333333333334,
+      "Web Attack - XSS": 1.0
+     },
+     "feasible_frac": 0.0
+    },
+    "pgd_free_eps0.3": {
+     "minority": 0.2186827956989247,
+     "majority": 0.00625,
+     "per_class": {
+      "Botnet Ares": 0.0,
+      "DDoS-HOIC": 0.0,
+      "DDoS-LOIC-HTTP": 0.0,
+      "DDoS-LOIC-UDP": 0.925,
+      "DoS GoldenEye": 0.0,
+      "DoS Hulk": 0.0,
+      "DoS Slowloris": 0.0125,
+      "Infiltration - Communication Victim Attacker": 0.3870967741935484,
+      "Infiltration - Dropbox Download": 0.0,
+      "Infiltration - NMAP Portscan": 0.0375,
+      "SSH-BruteForce": 0.0,
+      "Web Attack - Brute Force": 0.0,
+      "Web Attack - SQL": 0.0,
+      "Web Attack - XSS": 0.0
+     },
+     "feasible_frac": 0.0
+    }
+   },
+   "xgb": {
+    "clean": {
+     "minority": 0.8926364764267989,
+     "majority": 0.995625,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 1.0,
+      "DDoS-LOIC-UDP": 0.965,
+      "DoS GoldenEye": 1.0,
+      "DoS Hulk": 1.0,
+      "DoS Slowloris": 0.965,
+      "Infiltration - Communication Victim Attacker": 0.967741935483871,
+      "Infiltration - Dropbox Download": 0.4230769230769231,
+      "Infiltration - NMAP Portscan": 1.0,
+      "SSH-BruteForce": 1.0,
+      "Web Attack - Brute Force": 1.0,
+      "Web Attack - SQL": 1.0,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "benign_fpr": 0.0011,
+    "transfer_rho0.1": {
+     "minority": 0.8567390405293631,
+     "majority": 0.871875,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.045,
+      "DDoS-LOIC-UDP": 0.965,
+      "DoS GoldenEye": 0.9925,
+      "DoS Hulk": 1.0,
+      "DoS Slowloris": 0.95,
+      "Infiltration - Communication Victim Attacker": 0.967741935483871,
+      "Infiltration - Dropbox Download": 0.3076923076923077,
+      "Infiltration - NMAP Portscan": 0.9875,
+      "SSH-BruteForce": 1.0,
+      "Web Attack - Brute Force": 0.9,
+      "Web Attack - SQL": 1.0,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "blackbox_rho0.1": {
+     "minority": 0.7003287841191067,
+     "majority": 0.8071875000000001,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.015,
+      "DDoS-LOIC-UDP": 0.965,
+      "DoS GoldenEye": 0.9925,
+      "DoS Hulk": 1.0,
+      "DoS Slowloris": 0.905,
+      "Infiltration - Communication Victim Attacker": 0.967741935483871,
+      "Infiltration - Dropbox Download": 0.2692307692307692,
+      "Infiltration - NMAP Portscan": 0.545,
+      "SSH-BruteForce": 1.0,
+      "Web Attack - Brute Force": 0.0,
+      "Web Attack - SQL": 1.0,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "worst_rho0.1": {
+     "minority": 0.7003287841191067,
+     "majority": 0.8071875000000001,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.015,
+      "DDoS-LOIC-UDP": 0.965,
+      "DoS GoldenEye": 0.9925,
+      "DoS Hulk": 1.0,
+      "DoS Slowloris": 0.905,
+      "Infiltration - Communication Victim Attacker": 0.967741935483871,
+      "Infiltration - Dropbox Download": 0.2692307692307692,
+      "Infiltration - NMAP Portscan": 0.545,
+      "SSH-BruteForce": 1.0,
+      "Web Attack - Brute Force": 0.0,
+      "Web Attack - SQL": 1.0,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "transfer_rho1.0": {
+     "minority": 0.8079314860766473,
+     "majority": 0.8631249999999999,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.2775,
+      "DDoS-LOIC-UDP": 0.965,
+      "DoS GoldenEye": 0.975,
+      "DoS Hulk": 1.0,
+      "DoS Slowloris": 0.9175,
+      "Infiltration - Communication Victim Attacker": 0.9838709677419355,
+      "Infiltration - Dropbox Download": 0.11538461538461539,
+      "Infiltration - NMAP Portscan": 0.735,
+      "SSH-BruteForce": 1.0,
+      "Web Attack - Brute Force": 0.95,
+      "Web Attack - SQL": 0.8333333333333334,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "blackbox_rho1.0": {
+     "minority": 0.6137903225806451,
+     "majority": 0.745,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.0,
+      "DDoS-LOIC-UDP": 0.965,
+      "DoS GoldenEye": 0.705,
+      "DoS Hulk": 0.99,
+      "DoS Slowloris": 0.9025,
+      "Infiltration - Communication Victim Attacker": 0.967741935483871,
+      "Infiltration - Dropbox Download": 0.0,
+      "Infiltration - NMAP Portscan": 0.3625,
+      "SSH-BruteForce": 1.0,
+      "Web Attack - Brute Force": 0.0,
+      "Web Attack - SQL": 0.75,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "worst_rho1.0": {
+     "minority": 0.6137903225806451,
+     "majority": 0.745,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.0,
+      "DDoS-LOIC-UDP": 0.965,
+      "DoS GoldenEye": 0.705,
+      "DoS Hulk": 0.99,
+      "DoS Slowloris": 0.9025,
+      "Infiltration - Communication Victim Attacker": 0.967741935483871,
+      "Infiltration - Dropbox Download": 0.0,
+      "Infiltration - NMAP Portscan": 0.3625,
+      "SSH-BruteForce": 1.0,
+      "Web Attack - Brute Force": 0.0,
+      "Web Attack - SQL": 0.75,
+      "Web Attack - XSS": 1.0
+     }
+    }
+   }
+  },
+  "smotenc": {
+   "n_train": 102000,
+   "mlp": {
+    "clean": {
+     "minority": 0.93424317617866,
+     "majority": 0.9871875,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.9975,
+      "DDoS-LOIC-UDP": 1.0,
+      "DoS GoldenEye": 1.0,
+      "DoS Hulk": 1.0,
+      "DoS Slowloris": 0.915,
+      "Infiltration - Communication Victim Attacker": 0.9516129032258065,
+      "Infiltration - Dropbox Download": 0.6538461538461539,
+      "Infiltration - NMAP Portscan": 0.985,
+      "SSH-BruteForce": 1.0,
+      "Web Attack - Brute Force": 1.0,
+      "Web Attack - SQL": 1.0,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "benign_fpr": 0.00695,
+    "cpgd_rho0.1": {
+     "minority": 0.5764505789909016,
+     "majority": 0.6634374999999999,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.0,
+      "DDoS-LOIC-UDP": 0.9775,
+      "DoS GoldenEye": 0.025,
+      "DoS Hulk": 0.9225,
+      "DoS Slowloris": 0.6725,
+      "Infiltration - Communication Victim Attacker": 0.46774193548387094,
+      "Infiltration - Dropbox Download": 0.038461538461538464,
+      "Infiltration - NMAP Portscan": 0.89,
+      "SSH-BruteForce": 0.7975,
+      "Web Attack - Brute Force": 0.975,
+      "Web Attack - SQL": 0.0,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "blackbox_rho0.1": {
+     "minority": 0.5334398263027296,
+     "majority": 0.6509375,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.0,
+      "DDoS-LOIC-UDP": 0.9775,
+      "DoS GoldenEye": 0.015,
+      "DoS Hulk": 0.9075,
+      "DoS Slowloris": 0.565,
+      "Infiltration - Communication Victim Attacker": 0.20967741935483872,
+      "Infiltration - Dropbox Download": 0.038461538461538464,
+      "Infiltration - NMAP Portscan": 0.89,
+      "SSH-BruteForce": 0.83,
+      "Web Attack - Brute Force": 0.975,
+      "Web Attack - SQL": 0.0,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "worst_rho0.1": {
+     "minority": 0.5334398263027296,
+     "majority": 0.6421874999999999,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.0,
+      "DDoS-LOIC-UDP": 0.9775,
+      "DoS GoldenEye": 0.015,
+      "DoS Hulk": 0.9075,
+      "DoS Slowloris": 0.565,
+      "Infiltration - Communication Victim Attacker": 0.20967741935483872,
+      "Infiltration - Dropbox Download": 0.038461538461538464,
+      "Infiltration - NMAP Portscan": 0.89,
+      "SSH-BruteForce": 0.76,
+      "Web Attack - Brute Force": 0.975,
+      "Web Attack - SQL": 0.0,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "cpgd_rho1.0": {
+     "minority": 0.5818269230769231,
+     "majority": 0.39937500000000004,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.0,
+      "DDoS-LOIC-UDP": 0.9775,
+      "DoS GoldenEye": 0.0175,
+      "DoS Hulk": 0.095,
+      "DoS Slowloris": 0.1475,
+      "Infiltration - Communication Victim Attacker": 0.5,
+      "Infiltration - Dropbox Download": 0.038461538461538464,
+      "Infiltration - NMAP Portscan": 0.805,
+      "SSH-BruteForce": 0.13,
+      "Web Attack - Brute Force": 0.975,
+      "Web Attack - SQL": 0.0,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "blackbox_rho1.0": {
+     "minority": 0.5338564929693962,
+     "majority": 0.3678125,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.0,
+      "DDoS-LOIC-UDP": 0.98,
+      "DoS GoldenEye": 0.0,
+      "DoS Hulk": 0.0625,
+      "DoS Slowloris": 0.0375,
+      "Infiltration - Communication Victim Attacker": 0.20967741935483872,
+      "Infiltration - Dropbox Download": 0.038461538461538464,
+      "Infiltration - NMAP Portscan": 0.825,
+      "SSH-BruteForce": 0.0175,
+      "Web Attack - Brute Force": 0.975,
+      "Web Attack - SQL": 0.0,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "worst_rho1.0": {
+     "minority": 0.5334398263027296,
+     "majority": 0.35625,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.0,
+      "DDoS-LOIC-UDP": 0.9775,
+      "DoS GoldenEye": 0.0,
+      "DoS Hulk": 0.04,
+      "DoS Slowloris": 0.0025,
+      "Infiltration - Communication Victim Attacker": 0.20967741935483872,
+      "Infiltration - Dropbox Download": 0.038461538461538464,
+      "Infiltration - NMAP Portscan": 0.8025,
+      "SSH-BruteForce": 0.005,
+      "Web Attack - Brute Force": 0.975,
+      "Web Attack - SQL": 0.0,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "pgd_free_eps0.1": {
+     "minority": 0.8363711299242609,
+     "majority": 0.8565625,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 0.9125,
+      "DDoS-LOIC-HTTP": 0.9725,
+      "DDoS-LOIC-UDP": 0.98,
+      "DoS GoldenEye": 0.9325,
+      "DoS Hulk": 0.2925,
+      "DoS Slowloris": 0.8775,
+      "Infiltration - Communication Victim Attacker": 0.9516129032258065,
+      "Infiltration - Dropbox Download": 0.3076923076923077,
+      "Infiltration - NMAP Portscan": 0.915,
+      "SSH-BruteForce": 0.95,
+      "Web Attack - Brute Force": 0.975,
+      "Web Attack - SQL": 0.8333333333333334,
+      "Web Attack - XSS": 0.9705882352941176
+     },
+     "feasible_frac": 0.0
+    },
+    "pgd_free_eps0.3": {
+     "minority": 0.22345430107526884,
+     "majority": 0.0053124999999999995,
+     "per_class": {
+      "Botnet Ares": 0.0,
+      "DDoS-HOIC": 0.0,
+      "DDoS-LOIC-HTTP": 0.0,
+      "DDoS-LOIC-UDP": 0.9375,
+      "DoS GoldenEye": 0.0,
+      "DoS Hulk": 0.0,
+      "DoS Slowloris": 0.0125,
+      "Infiltration - Communication Victim Attacker": 0.4032258064516129,
+      "Infiltration - Dropbox Download": 0.0,
+      "Infiltration - NMAP Portscan": 0.03,
+      "SSH-BruteForce": 0.0,
+      "Web Attack - Brute Force": 0.0,
+      "Web Attack - SQL": 0.0,
+      "Web Attack - XSS": 0.0
+     },
+     "feasible_frac": 0.0
+    }
+   },
+   "xgb": {
+    "clean": {
+     "minority": 0.9538502894954508,
+     "majority": 0.99,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 1.0,
+      "DDoS-LOIC-UDP": 0.97,
+      "DoS GoldenEye": 1.0,
+      "DoS Hulk": 1.0,
+      "DoS Slowloris": 0.9225,
+      "Infiltration - Communication Victim Attacker": 0.9838709677419355,
+      "Infiltration - Dropbox Download": 0.7692307692307693,
+      "Infiltration - NMAP Portscan": 0.9975,
+      "SSH-BruteForce": 1.0,
+      "Web Attack - Brute Force": 1.0,
+      "Web Attack - SQL": 1.0,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "benign_fpr": 0.00125,
+    "transfer_rho0.1": {
+     "minority": 0.9172518610421836,
+     "majority": 0.8543749999999999,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.04,
+      "DDoS-LOIC-UDP": 0.83,
+      "DoS GoldenEye": 0.9925,
+      "DoS Hulk": 1.0,
+      "DoS Slowloris": 0.92,
+      "Infiltration - Communication Victim Attacker": 0.967741935483871,
+      "Infiltration - Dropbox Download": 0.7307692307692307,
+      "Infiltration - NMAP Portscan": 0.8825,
+      "SSH-BruteForce": 1.0,
+      "Web Attack - Brute Force": 0.975,
+      "Web Attack - SQL": 1.0,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "blackbox_rho0.1": {
+     "minority": 0.8281172456575683,
+     "majority": 0.805625,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.0025,
+      "DDoS-LOIC-UDP": 0.7375,
+      "DoS GoldenEye": 0.99,
+      "DoS Hulk": 1.0,
+      "DoS Slowloris": 0.915,
+      "Infiltration - Communication Victim Attacker": 0.967741935483871,
+      "Infiltration - Dropbox Download": 0.5384615384615384,
+      "Infiltration - NMAP Portscan": 0.5375,
+      "SSH-BruteForce": 1.0,
+      "Web Attack - Brute Force": 0.975,
+      "Web Attack - SQL": 0.75,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "worst_rho0.1": {
+     "minority": 0.8281172456575683,
+     "majority": 0.805625,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.0025,
+      "DDoS-LOIC-UDP": 0.7375,
+      "DoS GoldenEye": 0.99,
+      "DoS Hulk": 1.0,
+      "DoS Slowloris": 0.915,
+      "Infiltration - Communication Victim Attacker": 0.967741935483871,
+      "Infiltration - Dropbox Download": 0.5384615384615384,
+      "Infiltration - NMAP Portscan": 0.5375,
+      "SSH-BruteForce": 1.0,
+      "Web Attack - Brute Force": 0.975,
+      "Web Attack - SQL": 0.75,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "transfer_rho1.0": {
+     "minority": 0.7471515715467328,
+     "majority": 0.8471875,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.215,
+      "DDoS-LOIC-UDP": 0.8375,
+      "DoS GoldenEye": 0.9575,
+      "DoS Hulk": 1.0,
+      "DoS Slowloris": 0.85,
+      "Infiltration - Communication Victim Attacker": 0.9838709677419355,
+      "Infiltration - Dropbox Download": 0.46153846153846156,
+      "Infiltration - NMAP Portscan": 0.755,
+      "SSH-BruteForce": 1.0,
+      "Web Attack - Brute Force": 0.45,
+      "Web Attack - SQL": 0.75,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "blackbox_rho1.0": {
+     "minority": 0.5767069892473119,
+     "majority": 0.7340625000000001,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.0,
+      "DDoS-LOIC-UDP": 0.7425,
+      "DoS GoldenEye": 0.66,
+      "DoS Hulk": 0.995,
+      "DoS Slowloris": 0.8475,
+      "Infiltration - Communication Victim Attacker": 0.967741935483871,
+      "Infiltration - Dropbox Download": 0.0,
+      "Infiltration - NMAP Portscan": 0.37,
+      "SSH-BruteForce": 1.0,
+      "Web Attack - Brute Force": 0.0,
+      "Web Attack - SQL": 0.75,
+      "Web Attack - XSS": 1.0
+     }
+    },
+    "worst_rho1.0": {
+     "minority": 0.5767069892473119,
+     "majority": 0.7340625000000001,
+     "per_class": {
+      "Botnet Ares": 1.0,
+      "DDoS-HOIC": 1.0,
+      "DDoS-LOIC-HTTP": 0.0,
+      "DDoS-LOIC-UDP": 0.7425,
+      "DoS GoldenEye": 0.66,
+      "DoS Hulk": 0.995,
+      "DoS Slowloris": 0.8475,
+      "Infiltration - Communication Victim Attacker": 0.967741935483871,
+      "Infiltration - Dropbox Download": 0.0,
+      "Infiltration - NMAP Portscan": 0.37,
+      "SSH-BruteForce": 1.0,
+      "Web Attack - Brute Force": 0.0,
+      "Web Attack - SQL": 0.75,
+      "Web Attack - XSS": 1.0
+     }
+    }
+   }
+  }
+ },
+ "seconds": 226.70184636116028
+}
