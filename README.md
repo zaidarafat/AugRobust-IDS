@@ -42,6 +42,22 @@ Corrected CSE-CIC-IDS2018 and CIC-IDS2017 flows (Engelen et al., 2021; Liu et al
 `data/cicids2018/` and `data/cicids2017/`; they are not redistributed here. The stratified samples were produced with
 the sampling script of the HostDP repository (https://github.com/zaidarafat/HostDP).
 
+## Which script produces what
+
+All reported runs used seeds 0–4 (`configs/main_2018.json`, `configs/main_2017.json`), executed with
+`scripts/kaggle/kaggle_run.py` (CSE-CIC-IDS2018: seeds 0–2 and 3–4 in two processes; CIC-IDS2017: seeds 0–4).
+
+| Paper item | Script | Output |
+|---|---|---|
+| Table 1 (controls, bounds) | `augrobust/constraints.py` (`budget_caps`, `apply_controls`) | — |
+| Section 3.3 tests | `tests/test_constraints.py` | 18 passing tests |
+| Table 2 (minority classes) | `scripts/class_counts.py` | printed |
+| Table 3, paired tests | `analysis/analyze.py` | `results/analysis/minority_detection_mean_sd.csv`, `tests_vs_none.csv` |
+| Table 4 (clean cost) | `analysis/analyze.py` | `results/analysis/table_cost.csv` |
+| RQ1, RQ2 numbers | `analysis/analyze.py` | printed |
+| Section 5.4, Appendix A (Table A1, diagnostics) | `analysis/analyze.py` | printed, `results/analysis/rq4_gain_vs_quality.csv` |
+| Figs. 1–2 | `analysis/make_figures.py` | `figures/*.png` |
+
 ## Reproduce
 
 ```
@@ -50,6 +66,7 @@ python -m pytest -q tests
 python -m augrobust.run_experiment --config configs/main_2018.json
 python -m augrobust.run_experiment --config configs/main_2017.json
 python analysis/analyze.py
+python analysis/make_figures.py
 ```
 
 The conditional WGAN-GP follows the minority augmenter of R.M. Aljubouri, E.M. Abdulhussein, Z.A. Abdulazeez,

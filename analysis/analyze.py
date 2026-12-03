@@ -68,4 +68,14 @@ b = W[W.method == "none"].set_index(["ds", "model", "seed", "cls"]).det.rename("
 D = W[W.method.isin(Q.method.unique())].join(b, on=["ds", "model", "seed", "cls"])
 D = D.assign(gain=D.det - D.b).merge(Q, on=["ds", "seed", "method", "cls"])
 D.to_csv(os.path.join(OUT, "rq4_gain_vs_quality.csv"), index=False)
-print(smf.mixedlm("gain ~ w1 + ident + C(model)", D, groups=D["ds"] + "|" + D["cls"]).fit().summary().tables[1])
+grp = D["ds"] + "|" + D["cls"]
+fit = smf.mixedlm("gain ~ w1 + ident + C(model)", D, groups=grp).fit()
+print("RQ4 mixed model, n =", int(fit.nobs), "groups =", grp.nunique()); print(fit.summary().tables[1])
+res = fit.resid
+from scipy import stats
+print("residuals: sd %.3f skew %.2f excess kurtosis %.2f, Shapiro W %.3f p %.2g" % ((res.std(), stats.skew(res), stats.kurtosis(res)) + tuple(stats.shapiro(res))))
+print("share of zero gains", round((D.gain == 0).mean(), 3))
+ols = smf.ols("gain ~ w1 + ident + C(model)", D).fit(cov_type="cluster", cov_kwds={"groups": pd.factorize(grp)[0]})
+print("OLS with clustered s.e. (Appendix A):"); print(ols.summary().tables[1])
+for m, g in D.groupby("model"):
+    print("RQ4", m, "Spearman(identity share, gain):", round(stats.spearmanr(g.ident, g.gain).statistic, 3))
